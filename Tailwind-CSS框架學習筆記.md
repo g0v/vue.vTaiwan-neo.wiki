@@ -1,5 +1,7 @@
 # Tailwind 筆記
 
+* [Tailwind官網說明書](https://tailwindcss.com/docs/installation/using-vite)
+
 ### 外留白 margin 和內留白 padding：
 
 * `mx` （margin-x 軸）
